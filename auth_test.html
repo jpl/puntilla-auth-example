@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en" class="">
+    <head>
+        <meta charset="UTF-8" />
+    </head>
+    <body>
+        <h1>👋 Hello World!</h1>
+        <a href="https://api.idol.io/users/auth/google_oauth2"
+            >Link to labelcamp</a
+        >
+        <script>
+            const urlParams = new URLSearchParams(window.location.search);
+            const accessToken = urlParams.get("access-token");
+            if (accessToken) {
+                window.location.href = `https://app.labelcamp.io?access-token=${accessToken}`;
+            }
+        </script>
+    </body>
+</html>
